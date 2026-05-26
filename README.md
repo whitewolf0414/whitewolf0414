@@ -1,25 +1,20 @@
 <p>
  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:001a00,50:00cc66,100:b3ffcc&height=140&section=header&animation=fadeIn" style="width:100%;"/>
 </p>
-
 <h1 align="center">
   Harichand
 </h1>
-
 <h3 align="center">
  Cybersecurity Researcher
 </h3>
-
 <p align="center">
- <img src="https://readme-typing-svg.herokuapp.com?color=33FF99&center=true&vCenter=true&size=22&lines=Turning+Curiosity+Into+Security;Cybersecurity+Researcher;Exploring+Hidden+Systems;Linux+%7C+Active+Directory+%7C+Security;Learning.+Breaking.+Securing.;Focused.+Consistent." />
+ <img src="https://readme-typing-svg.herokuapp.com?color=33FF99&center=true&vCenter=true&size=22&lines=Turning+Curiosity+Into+Security;Cybersecurity+Researcher;Exploring+Hidden+Systems; Linux+%7C+Active+Directory+%7C+Security;Learning.+Breaking.+Securing.;Focused.+Consistent." />
 </p>
-
 <p align="center">
  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:001a00,50:33ff99,100:b3ffcc&height=4&animation=twinkling"/>
 </p>
 
 ---
-
 # 👨‍💻 About Me
 
 Cybersecurity Researcher and System Administration enthusiast focused on Linux, Windows infrastructure, Active Directory, networking, and security operations. Passionate about understanding how systems work, identifying security weaknesses, and building practical technical skills through hands-on labs, scripting, automation, and real-world troubleshooting.
@@ -36,7 +31,6 @@ Currently developing expertise in:
 I enjoy exploring cybersecurity concepts, improving operational workflows, and continuously learning technologies related to infrastructure security, system administration, and defensive security practices.
 
 ---
-
 # 🧠 Mindset
 
 > “Built through curiosity, consistency, and continuous learning.”
@@ -48,7 +42,6 @@ I enjoy exploring cybersecurity concepts, improving operational workflows, and c
 - Continuously improving through labs and technical research
 
 ---
-
 # 🌐 Connect With Me
 
 <p align="center">
@@ -136,17 +129,6 @@ I enjoy exploring cybersecurity concepts, improving operational workflows, and c
 </p>
 
 ---
-
-# 📚 Learning Journey
-
-- Cybersecurity & ICS Webinar Participant
-- Practicing Linux & Active Directory Administration
-- Building hands-on cybersecurity labs
-- Exploring SIEM, automation, and monitoring tools
-- Learning through real-world troubleshooting and scripting
-
----
-
 <p align="center">
  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:001a00,50:00cc66,100:b3ffcc&height=140&section=footer"/>
 </p>
