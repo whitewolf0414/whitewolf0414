@@ -113,27 +113,6 @@ I enjoy exploring cybersecurity concepts, improving operational workflows, and c
 - Security Research & Hands-on Labs
 - Infrastructure Troubleshooting
 
----
-
-# 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=whitewolf0414&show_icons=true&theme=chartreuse-dark&hide_border=true" />
-
-  <img src="https://nirzak-streak-stats.vercel.app/?user=whitewolf0414&theme=chartreuse-dark&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=whitewolf0414&theme=chartreuse-dark&hide_border=true&layout=compact" />
-</p>
-
----
-
-# 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=whitewolf0414&theme=chartreuse-dark&hide_border=true"/>
-</p>
 
 ---
 
