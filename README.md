@@ -102,6 +102,11 @@ I enjoy exploring cybersecurity concepts, improving operational workflows, and c
 </p>
 
 ---
+## 🏆 Hack The Box
+
+[![Hack The Box](https://www.hackthebox.com/badge/image/YOUR_NUMERIC_HTB_ID)](https://profile.hackthebox.com/profile/019d622f-588e-7383-98a4-8340db873f08)
+
+---
 
 # 🚀 Current Focus
 
